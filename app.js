@@ -3,7 +3,6 @@ import staticFastify from '@fastify/static'
 import path from 'node:path'
 import {generateJWT, parseToken, validateToken} from './JWT.js'
 
-const TOKEN_SECRET = 'dkjfshdkjfhksdhkfjhsdkjf'
 export function buildApp(config = {}){
     const {
         tokenSecret,
