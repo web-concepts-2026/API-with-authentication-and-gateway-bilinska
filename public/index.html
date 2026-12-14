@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechShop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">TechShop</a>
+      <nav class="nav">
+        <a href="#" class="active">Products</a>
+        <a href="#">Categories</a>
+        <a href="#">Brands</a>
+        <a href="#">About</a>
+      </nav>
+      <div id="option-log-out" hidden>
+        <span id="user-login"></span>
+        <button type="button" id="log-out-btn">Log out</button>
+      </div>
+      <button type="button" class="cart-btn" id="cart-btn">
+        Cart <span class="badge" id="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="for-non-authorized" class="for-non-authorized">
+      <form method="post" id="form-auth" class="form-auth">
+          <div class="form-auth-item">
+            <label for="login">Enter your login: </label>
+            <input type="text" name="login" id="login" required />
+          </div>
+          <div class="form-auth-item">
+            <label for="password">Enter your password: </label>
+            <input type="password" name="password" id="password" required />
+          </div>
+          <div class="form-auth-item">
+            <button type="submit" class="auth-btn" id="auth-btn">Log In</button>
+          </div>
+          <div class="form-auth-item">
+            <p id="error-status-code"></p>
+          </div>
+        </form>
+      </div>
+    <div id="for-authorized" class="for-authorized" hidden>
+      <p id="status" class="status"></p>
+      <!-- Example markup for one product. Replace these static cards with ones rendered from the API. -->
+      <section id="products" class="products">
+      </section>
+      <nav class="pagination" id="pagination">
+        <button type="button" id = "prev" class="btn" disabled>← Prev</button>
+        <span class="page-info">Page 1 of 6</span>
+        <button type="button" id = "next" class="btn"> Next →</button>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 TechShop · KSE Web Concepts · DOM practice</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
