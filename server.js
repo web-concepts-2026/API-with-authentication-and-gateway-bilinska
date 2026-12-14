@@ -10,7 +10,7 @@ const config = {
 }
 
 if (!config.tokenSecret || !config.authLogin || !config.authPassword) {
-    throw new Error('Missing required environment variables: TOKEN_SECRET, AUTH_LOGIN, AUTH_PASSWORD')
+    throw new Error('Missing required environment variables: JWT_SECRET, AUTH_LOGIN, AUTH_PASSWORD')
 }
 
 const app = buildApp(config)
